@@ -1,0 +1,9 @@
+plot "datos.txt" u 1:2 w lp t "y1", \
+    "" u 1:3 w lp t "y2", \
+    "" u 1:4 w lp t "y3", \
+    "" u 1:5 w lp t "y4"
+
+
+e1:
+
+sort -n "e1_big_test.txt" | uniq -c | sort -k2n > number_count.txt
